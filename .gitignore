@@ -1,0 +1,19 @@
+# Secrets — NEVER commit
+.deployer-key
+.deployer-address
+.env
+*.key
+
+# Foundry
+lib/
+foundry.lock
+cache/
+out/
+broadcast/*/31337/
+broadcast/*/run-latest.json
+docs/
+
+# Misc
+.DS_Store
+node_modules/
+lib/

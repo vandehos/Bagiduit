@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+test = "test"
+# Aevum (QDay testnet, chain 44005) is Shanghai-only: Cancun opcodes
+# (MCOPY, TSTORE/TLOAD, blob ops) do not exist there.
+evm_version = "shanghai"
+solc_version = "0.8.28"
+optimizer = true
+optimizer_runs = 200
+
+[rpc_endpoints]
+aevum = "https://rpc-test.qday.info"
+
+[etherscan]
+# Explorer verifier is not functional yet on Aevum testnet; source
+# verification for the challenge is done via README commit links.
