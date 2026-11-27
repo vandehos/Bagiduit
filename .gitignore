@@ -9,8 +9,7 @@ lib/
 foundry.lock
 cache/
 out/
-broadcast/*/31337/
-broadcast/*/run-latest.json
+broadcast/
 docs/
 
 # Misc
