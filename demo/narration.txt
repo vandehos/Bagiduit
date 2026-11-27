@@ -1,0 +1,13 @@
+Di banyak warung dan usaha kecil, bagi hasil kelihatan sederhana, tetapi praktiknya sering merepotkan. Pemilik menerima semua uang, lalu menghitung bagian pemasok, karyawan, atau tabungan secara manual. Cara ini lambat, rawan salah hitung, dan sulit dibuktikan. Jika ada tiga penerima saja, satu pembayaran bisa berubah menjadi beberapa transfer lanjutan dan catatan yang tidak selalu rapi.
+
+BagiDuit mengubah penerima pembayaran itu sendiri. Pembuat split menentukan penerima dan persentase, lalu membagikan satu link. Ketika link dibuka, pembayar cukup membayar satu kali dalam tUSD8. Kontrak pintar BagiDuit langsung membagi seluruh jumlah secara proporsional kepada setiap penerima dalam transaksi yang sama. Tidak ada penampungan dana oleh admin, tidak ada meneruskan uang satu per satu, dan tidak ada rekonsiliasi spreadsheet setelahnya.
+
+Ada dua cara membayar. Cara pertama adalah jalur klasik: pembayar menyetujui penggunaan token, lalu memanggil fungsi bayar. Cara kedua jauh lebih ringkas. Dengan otorisasi transfer EIP tiga nol nol sembilan, pembayar cukup menandatangani izin di wallet. Ia tidak perlu persetujuan token terpisah dan tidak perlu memegang koin gas. Tanda tangan itu dapat dikirimkan oleh relayer, pedagang, atau antarmuka BagiDuit. Bagi pembayar, pengalaman akhirnya hanya satu tanda tangan.
+
+Ini bukan sekadar konsep. BagiDuit sudah terpasang dan diuji langsung di QDay Aevum Testnet, jaringan nomor empat empat nol nol lima. Alamat kontrak ringkasnya nol eks nol lima de delapan sampai lima e de ef. Kontrak memakai tUSD8 resmi dan tidak memiliki pemilik atau fungsi penarikan admin.
+
+Contoh nyatanya adalah split Warung Berkah dengan komposisi tujuh puluh persen, dua puluh persen, dan sepuluh persen. Pada pembayaran klasik sebesar tiga tUSD8, penerima pertama mendapat dua koma satu, penerima kedua nol koma enam, dan penerima ketiga nol koma tiga. Semuanya tercatat dalam satu transaksi dan saldo kontrak kembali nol.
+
+Kami juga membuktikan jalur gasless sebesar satu tUSD8. Hasilnya tujuh puluh persen menjadi nol koma tujuh, dua puluh persen menjadi nol koma dua, dan sepuluh persen menjadi nol koma satu. Dua pembayaran tersebut dapat diperiksa publik di explorer Aevum. Di sisi pengembangan, sembilan belas dari sembilan belas pengujian Foundry lulus, termasuk matematika pembagian, sisa pembulatan, tanda tangan kedaluwarsa, percobaan replay, dan serangan reentrancy.
+
+BagiDuit menghadirkan perkakas pedagang dan pembayaran terutang dalam satu primitif yang terbuka dan dapat diverifikasi. Satu link, satu pembayaran, dan pembagian yang selesai seketika. Proyek ini open source dan dibangun khusus untuk Aevum Builder Challenge nomor satu. Terima kasih.

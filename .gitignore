@@ -16,3 +16,8 @@ docs/
 .DS_Store
 node_modules/
 lib/
+
+# Demo production artifacts (only the video deliverable + narration script are tracked)
+demo/*
+!demo/bagiduit-demo.mp4
+!demo/narration.txt

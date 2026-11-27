@@ -101,7 +101,7 @@ with real tUSD8 (see `DEPLOY.md` for the full record with verification).
     https://explorer-test.qday.info/tx/0xe596552d9f69ce49a59e1b78b3a7e0198353a4a573c4760c2dbea66abe634979
   - `payWithAuthorization` 1 tUSD8 (gasless EIP-3009 path):
     https://explorer-test.qday.info/tx/0xf821b4b8430b5bb42459bd9a7b38acc22f8b083b9684fc8b487c54f2a1449daf
-- Demo video: `[DIISI SETELAH DEMO]`
+- Demo video: `bagiduit-demo.mp4` (di folder `demo/` repo ini; ±3 menit, narasi Bahasa Indonesia)
 - Live demo: the `web/` folder in this repo, served statically (it reads the
   deployed contract above on chain 44005)
 
