@@ -15,9 +15,8 @@ window.BAGIDUIT_CONFIG = {
   tusd8DomainName: "tUSD8",
   tusd8DomainVersion: "2",
 
-  // BagiDuit contract address — [DIISI SETELAH DEPLOY]
-  // Deploy is pending testnet gas funding for the deployer wallet
-  // (see DEPLOY.md, "Blockers"). Replace this placeholder with the deployed
-  // address; the UI shows a warning banner while it is unset.
-  bagiDuitAddress: "0x0000000000000000000000000000000000000000",
+  // BagiDuit contract address — deployed on Aevum testnet 27 Nov 2026
+  // (deploy tx 0x080fe938231981ce12f7db4663972d41112ca63f26a9e3c7bfafbfef7adb68c8;
+  // see DEPLOY.md for the full deployment + live-test record).
+  bagiDuitAddress: "0x05d8F18285503Fc8D522aCC2F52c6c9FFDe35eDF",
 };

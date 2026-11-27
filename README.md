@@ -85,14 +85,25 @@ consumed by the token itself, making signed authorizations single-use.
 
 ## Deployed contracts
 
-> **[DIISI SETELAH DEPLOY]** — deployment is pending testnet gas funding for
-> the deployer wallet; see `DEPLOY.md` for the exact status and blockers.
+Deployed live on QDay Aevum Testnet on 27 Nov 2026 and exercised end-to-end
+with real tUSD8 (see `DEPLOY.md` for the full record with verification).
 
-- BagiDuit: `[DIISI SETELAH DEPLOY]` — explorer: `[DIISI SETELAH DEPLOY]`
-- Deployed from commit: `[DIISI SETELAH DEPLOY]`
-- Proof transactions: `[DIISI SETELAH DEPLOY]`
+- BagiDuit: `0x05d8F18285503Fc8D522aCC2F52c6c9FFDe35eDF` — explorer:
+  https://explorer-test.qday.info/address/0x05d8F18285503Fc8D522aCC2F52c6c9FFDe35eDF
+- Deploy tx:
+  https://explorer-test.qday.info/tx/0x080fe938231981ce12f7db4663972d41112ca63f26a9e3c7bfafbfef7adb68c8
+- Deployed from commit: `4436edf279b480af7f25644d8741663d150b66c4`
+- Proof transactions (demo split "Warung Berkah — bagi hasil", id 0,
+  70/20/10 across three recipients):
+  - createSplit:
+    https://explorer-test.qday.info/tx/0x36c6a23827e6b7efbcaa09dc56eaf168f9c36416c2855308be0c3a4d331ab14d
+  - `pay` 3 tUSD8 (approve + transferFrom path):
+    https://explorer-test.qday.info/tx/0xe596552d9f69ce49a59e1b78b3a7e0198353a4a573c4760c2dbea66abe634979
+  - `payWithAuthorization` 1 tUSD8 (gasless EIP-3009 path):
+    https://explorer-test.qday.info/tx/0xf821b4b8430b5bb42459bd9a7b38acc22f8b083b9684fc8b487c54f2a1449daf
 - Demo video: `[DIISI SETELAH DEMO]`
-- Live demo: `[DIISI SETELAH DEPLOY]` (the `web/` folder, served statically)
+- Live demo: the `web/` folder in this repo, served statically (it reads the
+  deployed contract above on chain 44005)
 
 ## Run it locally
 
