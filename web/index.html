@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BagiDuit — Split Payments with tUSD8 on Aevum</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+<script src="config.js"></script>
+</head>
+<body>
+<header>
+  <div>
+    <h1>BagiDuit</h1>
+    <p class="tagline">Satu link pembayaran tUSD8, dana langsung terbagi ke banyak penerima — termasuk jalur gasless (EIP-3009).</p>
+  </div>
+  <div class="wallet-box">
+    <button id="connectBtn">Hubungkan Wallet</button>
+    <span id="accountLabel" class="mono muted">belum terhubung</span>
+  </div>
+</header>
+
+<div id="deployWarning" class="warning" hidden>
+  <strong>Kontrak belum ter-deploy di testnet.</strong>
+  Alamat BagiDuit di <code>config.js</code> masih placeholder — deploy tertahan pendanaan gas wallet deployer (lihat DEPLOY.md).
+  Semua tombol transaksi dinonaktifkan sampai alamat diisi.
+</div>
+
+<main>
+  <section id="createSection">
+    <h2>Buat Split Baru</h2>
+    <label>Judul split
+      <input id="splitTitle" type="text" placeholder="mis. Warung Kopi Senja — bagi hasil harian" />
+    </label>
+    <div id="recipientRows"></div>
+    <div class="row-actions">
+      <button id="addRecipientBtn" type="button">+ Tambah Penerima</button>
+      <span id="shareTotal" class="muted">Total: 0%</span>
+    </div>
+    <button id="createBtn" class="primary">Buat Split</button>
+    <p id="createResult" class="result"></p>
+  </section>
+
+  <section id="paySection">
+    <h2>Bayar Split</h2>
+    <label>ID split
+      <input id="paySplitId" type="number" min="0" placeholder="0" />
+    </label>
+    <button id="loadSplitBtn" type="button">Muat Detail</button>
+    <div id="paySplitDetail" class="detail"></div>
+    <label>Jumlah (tUSD8)
+      <input id="payAmount" type="text" inputmode="decimal" placeholder="mis. 25.5" />
+    </label>
+    <div class="row-actions">
+      <button id="payClassicBtn" class="primary">Bayar (Approve + Pay)</button>
+      <button id="payGaslessBtn" class="primary alt">Bayar Gasless (Tanda Tangan EIP-3009)</button>
+    </div>
+    <p class="muted small">Jalur gasless: kamu hanya menandatangani otorisasi di wallet — tanpa approve, tanpa transaksi dari pihakmu; siapa pun dapat merelay-nya.</p>
+    <p id="payResult" class="result"></p>
+  </section>
+
+  <section id="listSection">
+    <h2>Daftar Split &amp; Penyelesaian</h2>
+    <button id="refreshBtn" type="button">Muat Ulang</button>
+    <div id="splitList"><p class="muted">Memuat…</p></div>
+  </section>
+</main>
+
+<footer class="muted small">
+  BagiDuit — Aevum Builder Challenge #1 · Chain QDay Aevum Testnet (44005) ·
+  Token tUSD8 <span class="mono">0x456569838f1d43009A91ebA4263147Afd7233483</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
